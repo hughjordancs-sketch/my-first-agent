@@ -1,0 +1,7 @@
+# Domains to flag when any device looks them up (subdomains match too).
+# One per line; hosts-file style lines ("0.0.0.0 example.com") also work.
+# Installed to /etc/pi-router/blocklist.txt — edit that copy on the Pi.
+# Tip: append a public list, e.g. a malware/tracker hosts file, for broader coverage.
+doubleclick.net
+googlesyndication.com
+app-measurement.com
